@@ -48,5 +48,5 @@ test("the bundled catalog is structurally valid", () => {
   const packageRoot = resolve(fileURLToPath(new URL("..", import.meta.url)));
   const result = validateCatalog(packageRoot);
   assert.deepEqual(result.errors, []);
-  assert.equal(result.catalog.length, 34);
+  assert.equal(result.catalog.length, 35);
 });

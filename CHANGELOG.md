@@ -1,5 +1,27 @@
 # Changelog
 
+## 0.3.0 - 2026-08-12
+
+### Added
+
+- Added `uipath-diagram-design`, a model-invoked skill for five
+  communication-grade UiPath diagram types: solution architecture, process
+  swimlane, interaction sequence, state and lifecycle, and deployment and
+  integration.
+- Added synchronized HTML, SVG, and 1600x900 PNG examples for all five types.
+- Added a standard-library Python exporter that extracts inline SVG and uses an
+  already installed Chrome, Edge, or Chromium browser for PNG rendering.
+- Added a simple three-step README quick start and a detailed skill guide with
+  example prompts, before-and-after guidance, output selection, and official
+  UiPath handoffs.
+- Added third-party attribution and the retained MIT notice for Kathryn
+  Lavery's `diagram-design` project.
+
+### Changed
+
+- Increased the catalog to 35 skills: 15 user-invoked and 20 model-invoked.
+- Updated package and plugin metadata to version 0.3.0.
+
 ## 0.2.0 - 2026-08-05
 
 ### Changed

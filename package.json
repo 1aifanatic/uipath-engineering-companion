@@ -1,6 +1,6 @@
 {
   "name": "uipath-boost",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Community skills for better UiPath automation.",
   "type": "module",
   "bin": {
@@ -15,6 +15,7 @@
     ".claude-plugin/",
     "README.md",
     "ACKNOWLEDGMENTS.md",
+    "THIRD_PARTY_LICENSES.md",
     "CHANGELOG.md",
     "LICENSE",
     "SECURITY.md"

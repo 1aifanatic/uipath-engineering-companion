@@ -7,6 +7,7 @@
 | Existing repository lacks project context | `uipath-project-discovery-agent` | `uipath-delivery-control-plane` after official context exists |
 | RPA, agent, Maestro, coded app, API workflow, function, connector, or solution implementation | Owning official product skill | `uipath-task-refinement` only when an existing planner task is too large or blocked incorrectly |
 | Artifact or solution quality review | `uipath-review` | `uipath-architecture-deepening` or `uipath-requirement-traceability` after the report |
+| Explanatory architecture, swimlane, sequence, lifecycle, or deployment visual | Official artifact or platform owner supplies verified facts | `uipath-diagram-design` creates the communication artifact |
 | Runtime failure, error, hang, slowdown, or wrong result | `uipath-troubleshoot` | `uipath-regression-harness` after the symptom or cause is anchored |
 | Test Manager operations and reports | `uipath-test` | `uipath-uat-session` only for facilitated business-language UAT observation capture |
 | Action Center task operations | `uipath-tasks` | `uipath-observability-design` only for task-aging metrics and correlation design |

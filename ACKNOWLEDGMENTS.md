@@ -16,6 +16,13 @@ Matt Pocock's repository is distributed under the
 Boost retains this acknowledgment so the source of those design influences is
 clear.
 
+The `uipath-diagram-design` skill is a focused UiPath adaptation of the visual
+grammar published in
+[Kathryn Lavery's diagram-design repository](https://github.com/cathrynlavery/diagram-design).
+The upstream project is distributed under the MIT License. UiPath Boost retains
+the copyright notice, records the reviewed upstream commit, and describes its
+modifications in [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md).
+
 Current UiPath product commands, schemas, artifact validation, deployment,
 tenant operations, and platform behavior remain owned by the
 [official UiPath skills repository](https://github.com/UiPath/skills).

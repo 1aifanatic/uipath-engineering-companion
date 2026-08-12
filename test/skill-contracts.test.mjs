@@ -9,7 +9,7 @@ const packageRoot = resolve(fileURLToPath(new URL("..", import.meta.url)));
 const catalog = loadCatalog(packageRoot);
 
 test("every skill has an exhaustive behavioral contract", () => {
-  assert.equal(Object.keys(SKILL_CONTRACTS).length, 34);
+  assert.equal(Object.keys(SKILL_CONTRACTS).length, 35);
   assert.deepEqual(
     Object.keys(SKILL_CONTRACTS).sort(),
     catalog.map((skill) => skill.name).sort()
@@ -27,10 +27,10 @@ test("every skill has an exhaustive behavioral contract", () => {
   }
 });
 
-test("the approved invocation split is 15 user and 19 model skills", () => {
+test("the approved invocation split is 15 user and 20 model skills", () => {
   assert.equal(USER_INVOKED_SKILLS.length, 15);
   assert.equal(
     Object.values(SKILL_CONTRACTS).filter((contract) => contract.invocation === "model").length,
-    19
+    20
   );
 });

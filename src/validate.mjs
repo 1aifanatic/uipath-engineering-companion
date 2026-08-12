@@ -16,7 +16,7 @@ function localMarkdownLinks(markdown) {
     );
 }
 
-export function validateCatalog(packageRoot, expectedCount = 34) {
+export function validateCatalog(packageRoot, expectedCount = 35) {
   const errors = [];
   let catalog = [];
   try {

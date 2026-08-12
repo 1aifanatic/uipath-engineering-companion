@@ -2,7 +2,7 @@
 
 **Community skills for better UiPath automation**
 
-UiPath Boost v0.2 gives you 34 Agent Skills for planning, designing, testing, releasing, operating, and explaining UiPath automations. Install the full catalog once, then use `uipath-project-router` to choose the smallest correct workflow for each job.
+UiPath Boost v0.3 gives you 35 Agent Skills for planning, designing, visualizing, testing, releasing, operating, and explaining UiPath automations. Install the full catalog once, then use `uipath-project-router` to choose the smallest correct workflow for each job.
 
 > [!IMPORTANT]
 > UiPath Boost is an independent community project maintained by [1aifanatic](https://github.com/1aifanatic). It is not an official UiPath product or skill catalog. Official UiPath skills remain the source of truth for product commands, schemas, validation, deployment, tenant operations, and current platform behavior.
@@ -16,7 +16,7 @@ npm install -g @uipath/cli
 uip skills install
 ```
 
-### 2. Install all 34 UiPath Boost skills
+### 2. Install all 35 UiPath Boost skills
 
 > [!TIP]
 > **Recommended:** Install the complete catalog globally. You will not need to return later and install skills one at a time.
@@ -27,7 +27,7 @@ npx skills add 1aifanatic/uipath-boost --skill '*' --agent codex --global --yes
 
 That single command:
 
-- Installs all 34 skills.
+- Installs all 35 skills.
 - Makes them available across your projects.
 - Gives the Project Router every available workflow to choose from.
 - Avoids repeated installation whenever your work moves from discovery to development, testing, release, or support.
@@ -47,13 +47,13 @@ Tell me the smallest correct sequence of official UiPath and UiPath Boost skills
 Do not modify files or platform resources while routing.
 ```
 
-You do not need to memorize all 34 skill names. Describe your goal and let the router select the right starting point.
+You do not need to memorize all 35 skill names. Describe your goal and let the router select the right starting point.
 
 ## Why install everything at once?
 
 | Benefit | What it means for you |
 |---|---|
-| One simple setup | Run one installation command instead of managing 34 separate installations. |
+| One simple setup | Run one installation command instead of managing 35 separate installations. |
 | Better routing | The router can choose from the complete catalog. |
 | End-to-end coverage | Move from discovery through delivery, testing, release, and support without stopping to install another skill. |
 | Consistent teams | Developers, testers, architects, and support teams can use the same skill set. |
@@ -61,16 +61,53 @@ You do not need to memorize all 34 skill names. Describe your goal and let the r
 
 ## How the skills start
 
-Installing the full catalog makes every skill available; it does not run all 34. UiPath Boost uses two clear invocation modes:
+Installing the full catalog makes every skill available; it does not run all 35. UiPath Boost uses two clear invocation modes:
 
 | Mode | What happens | Best for |
 |---|---|---|
 | **User-invoked** | You deliberately name the skill, such as `Use $uipath-project-router`. | Orchestration, durable workspaces, repository setup, and cross-project decisions. |
 | **Model-invoked** | You may name the skill, or the agent may select it when your request precisely matches. | Focused engineering disciplines such as component design, regression evidence, observability, or security assessment. |
 
-The 15 user-invoked skills are `uipath-project-router`, `uipath-architecture-deepening`, `uipath-delivery-control-plane`, `uipath-discovery-with-docs`, `uipath-learning-workspace`, `uipath-program-wayfinder`, `uipath-project-handoff`, `uipath-quality-gates-setup`, `uipath-source-control-guardrails`, `uipath-stakeholder-questionnaire`, `uipath-task-refinement`, `uipath-training-lab-scaffolder`, `uipath-uat-session`, `uipath-work-intake-triage`, and `uipath-workflow-spec-workspace`. The other 19 are model-invoked. Codex enforces the split through each skill's `agents/openai.yaml`; explicit-use wording preserves the same intent in other compatible agents.
+The 15 user-invoked skills are `uipath-project-router`, `uipath-architecture-deepening`, `uipath-delivery-control-plane`, `uipath-discovery-with-docs`, `uipath-learning-workspace`, `uipath-program-wayfinder`, `uipath-project-handoff`, `uipath-quality-gates-setup`, `uipath-source-control-guardrails`, `uipath-stakeholder-questionnaire`, `uipath-task-refinement`, `uipath-training-lab-scaffolder`, `uipath-uat-session`, `uipath-work-intake-triage`, and `uipath-workflow-spec-workspace`. The other 20 are model-invoked. Codex enforces the split through each skill's `agents/openai.yaml`; explicit-use wording preserves the same intent in other compatible agents.
 
 Invocation never expands authority. A skill still cannot edit source, operate a tenant, deploy, publish, or perform another consequential action unless your request authorizes it and the correct official UiPath owner performs the product work.
+
+## Create a UiPath diagram in three simple steps
+
+The `uipath-diagram-design` skill creates five communication-grade diagram types: solution architecture, process swimlane, interaction sequence, state and lifecycle, and deployment and integration.
+
+### 1. Install it
+
+The recommended full-catalog command above already includes the diagram skill. To install only this skill:
+
+```bash
+npx skills add 1aifanatic/uipath-boost --skill uipath-diagram-design --agent codex --global --yes
+```
+
+### 2. Describe what the reader should understand
+
+```text
+Use $uipath-diagram-design.
+
+Create a UiPath solution architecture from this approved SDD.
+Show the business input, UiPath services, queues, robots, human-review path,
+external systems, and operational evidence.
+Save HTML, SVG, and PNG and inspect the PNG before finishing.
+```
+
+You can also ask naturally: `Create a UiPath swimlane from these process notes and highlight the human exception handoff.`
+
+### 3. Use the right output
+
+| Format | Best use |
+|---|---|
+| HTML | Highest-fidelity browser view |
+| SVG | Scalable documentation and editing |
+| PNG | GitHub README, presentations, articles, and videos |
+
+![UiPath Diagram Design architecture example](skills/uipath-diagram-design/assets/example-solution-architecture.png)
+
+See the **[simple diagram guide and all five examples](docs/skills/uipath-diagram-design.md)**.
 
 ## Why UiPath Boost exists
 
@@ -128,7 +165,7 @@ UiPath Boost includes Codex and Claude plugin manifests in addition to the Agent
 For detailed explanations, before-and-after examples, prompts, completion checks, and official UiPath handoffs, open the **[complete skill guide library](docs/skills/README.md)** or select any skill below.
 
 <details>
-<summary><strong>View all 34 skills by category</strong></summary>
+<summary><strong>View all 35 skills by category</strong></summary>
 
 ### Routing and project continuity
 
@@ -153,6 +190,7 @@ For detailed explanations, before-and-after examples, prompts, completion checks
 - [`uipath-component-design`](docs/skills/uipath-component-design.md)
 - [`uipath-architecture-deepening`](docs/skills/uipath-architecture-deepening.md)
 - [`uipath-project-boundaries`](docs/skills/uipath-project-boundaries.md)
+- [`uipath-diagram-design`](docs/skills/uipath-diagram-design.md)
 - [`uipath-prototype`](docs/skills/uipath-prototype.md)
 - [`uipath-safe-refactor-plan`](docs/skills/uipath-safe-refactor-plan.md)
 
@@ -237,7 +275,7 @@ npm test
 npm pack --dry-run
 ```
 
-The validation suite checks all 34 skill packages, invocation policies, behavioral contracts, metadata, internal links, and retired conflicting skills. Installer tests cover interactive, selected-skill, starter, and full-catalog installation arguments.
+The validation suite checks all 35 skill packages, invocation policies, behavioral contracts, metadata, internal links, and retired conflicting skills. Installer tests cover interactive, selected-skill, starter, and full-catalog installation arguments.
 
 ## Learn more
 
@@ -246,6 +284,7 @@ The validation suite checks all 34 skill packages, invocation policies, behavior
 - [Strategy and publishing plan](docs/STRATEGY-AND-PUBLISHING-PLAN.md)
 - [Changelog](CHANGELOG.md)
 - [Acknowledgments](ACKNOWLEDGMENTS.md)
+- [Third-party licenses](THIRD_PARTY_LICENSES.md)
 - [Contribution guide](CONTRIBUTING.md)
 - [Security policy](SECURITY.md)
 - [Official UiPath skills](https://github.com/UiPath/skills)
@@ -253,6 +292,6 @@ The validation suite checks all 34 skill packages, invocation policies, behavior
 
 ## Status and license
 
-UiPath Boost v0.2 is a community release. Structural, behavioral-contract, metadata, link, helper-script, and installer checks protect the catalog, but not every skill has been exercised against every UiPath product, tenant configuration, license, operating system, or future CLI version.
+UiPath Boost v0.3 is a community release. Structural, behavioral-contract, metadata, link, helper-script, and installer checks protect the catalog, but not every skill has been exercised against every UiPath product, tenant configuration, license, operating system, or future CLI version.
 
 Licensed under the MIT License. See [LICENSE](LICENSE).

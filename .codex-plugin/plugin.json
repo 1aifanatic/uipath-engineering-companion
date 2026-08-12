@@ -1,6 +1,6 @@
 {
   "name": "uipath-boost",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Community engineering skills for planning, designing, testing, releasing, operating, and explaining UiPath automations.",
   "author": {
     "name": "1aifanatic",
@@ -22,7 +22,7 @@
   "interface": {
     "displayName": "UiPath Boost",
     "shortDescription": "Community engineering practices for UiPath delivery",
-    "longDescription": "Use 34 complementary skills for UiPath discovery, architecture, delivery continuity, testing discipline, release readiness, operational design, and knowledge transfer while official UiPath skills remain the source of product truth.",
+    "longDescription": "Use 35 complementary skills for UiPath discovery, architecture, diagram design, delivery continuity, testing discipline, release readiness, operational design, and knowledge transfer while official UiPath skills remain the source of product truth.",
     "developerName": "1aifanatic",
     "category": "Developer Tools",
     "capabilities": [
