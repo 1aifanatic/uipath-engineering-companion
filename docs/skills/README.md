@@ -13,7 +13,7 @@ This library explains every UiPath Boost skill in practical language. Each guide
 - Official UiPath handoffs and safety boundaries.
 - Links to the packaged skill, templates, references, and helper scripts.
 
-If you are unsure where to begin, start with the [UiPath Project Router](uipath-project-router.md). You can install all 34 skills once and let the router select the smallest correct workflow for each task.
+If you are unsure where to begin, start with the [UiPath Project Router](uipath-project-router.md). You can install all 35 skills once and let the router select the smallest correct workflow for each task.
 
 ```bash
 npx skills add 1aifanatic/uipath-boost --skill '*' --agent codex --global --yes
@@ -22,7 +22,7 @@ npx skills add 1aifanatic/uipath-boost --skill '*' --agent codex --global --yes
 ## Invocation key
 
 - **User-invoked (15):** start these deliberate workflows yourself with `Use $skill-name`. They include Project Router, Architecture Deepening, Delivery Control Plane, Discovery With Docs, Learning Workspace, Program Wayfinder, Project Handoff, Quality Gates Setup, Source Control Guardrails, Stakeholder Questionnaire, Task Refinement, Training Lab Scaffolder, UAT Session, Work Intake Triage, and Workflow Spec Workspace.
-- **Model-invoked (19):** name them directly or let the agent choose them when your request precisely matches. Every individual guide shows its mode in the **At a glance** table.
+- **Model-invoked (20):** name them directly or let the agent choose them when your request precisely matches. Every individual guide shows its mode in the **At a glance** table.
 
 Installing a skill only makes its instructions available. Invocation does not authorize file changes, tenant operations, deployment, publishing, or other consequential actions.
 
@@ -55,6 +55,7 @@ Installing a skill only makes its instructions available. Invocation does not au
 | [UiPath Component Design](uipath-component-design.md) | A reusable behavior needs a small stable contract and test seam. | Competing designs, trade-offs, selected contract, and acceptance examples. |
 | [UiPath Architecture Deepening](uipath-architecture-deepening.md) | A proven review or incident hotspot needs better seam options. | Change-surface map, ranked options, and safe design handoff. |
 | [UiPath Project Boundaries](uipath-project-boundaries.md) | Deep imports, cycles, or private-surface use make changes unsafe. | Boundary policy, automated checks, evidence, and migration plan. |
+| [UiPath Diagram Design](uipath-diagram-design.md) | Verified UiPath facts need a crisp architecture, swimlane, sequence, lifecycle, or deployment visual. | Accessible HTML, scalable SVG, reviewed PNG, and evidence status. |
 | [UiPath Prototype](uipath-prototype.md) | One design uncertainty can be answered by a small safe experiment. | Throwaway artifact, observed verdict, limitations, and cleanup record. |
 | [UiPath Safe Refactor Plan](uipath-safe-refactor-plan.md) | Proven technical debt must improve without changing approved behavior. | Invariants, safety net, tiny steps, rollback, and stop conditions. |
 

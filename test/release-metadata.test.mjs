@@ -14,7 +14,7 @@ test("package and plugin release metadata stay aligned", () => {
   const claudePlugin = readJson(".claude-plugin/plugin.json");
 
   assert.equal(packageJson.name, "uipath-boost");
-  assert.equal(packageJson.version, "0.2.0");
+  assert.equal(packageJson.version, "0.3.0");
   assert.equal(packageLock.version, packageJson.version);
   assert.equal(packageLock.packages[""].version, packageJson.version);
   assert.equal(codexPlugin.version, packageJson.version);
@@ -26,6 +26,7 @@ test("package and plugin release metadata stay aligned", () => {
     ".codex-plugin/",
     ".claude-plugin/",
     "ACKNOWLEDGMENTS.md",
+    "THIRD_PARTY_LICENSES.md",
     "CHANGELOG.md"
   ]) {
     assert.ok(packageJson.files.includes(packagedPath), `${packagedPath} must ship in npm package`);

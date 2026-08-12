@@ -7,13 +7,13 @@
 - **CLI command:** `uipath-boost`
 **Prepared:** July 31, 2026
 
-**Updated for v0.2.0:** August 5, 2026
+**Updated for v0.3.0:** August 12, 2026
 
 ## 1. Executive recommendation
 
 Use a hybrid ownership strategy:
 
-1. Keep all 34 complementary skills in this independent community repository.
+1. Keep all 35 complementary skills in this independent community repository.
 2. Treat this repository as the incubator, evidence base, installation source, and educational home.
 3. Contribute only mature, broadly useful, UiPath-specific capabilities upstream to `UiPath/skills`.
 4. Open one proposal and one pull request at a time rather than submitting the entire catalog.
@@ -189,7 +189,7 @@ Publishing to skills.sh makes sense for discovery and social proof. skills.sh in
 Launch sequence:
 
 1. Publish the GitHub repository publicly.
-2. Confirm `npx skills add 1aifanatic/uipath-boost --list` finds 34 skills.
+2. Confirm `npx skills add 1aifanatic/uipath-boost --list` finds 35 skills.
 3. Perform a clean installation of `uipath-project-router` using the GitHub source.
 4. Check for `https://skills.sh/1aifanatic/uipath-boost`.
 5. If it is not indexed after valid public installs, open a listing request in `vercel-labs/skills`.
@@ -344,12 +344,12 @@ Track outcomes rather than only install counts:
 
 - [ ] Confirm repository name and public visibility.
 - [ ] Initialize Git and set the default branch to `main`.
-- [ ] Review all 34 skills and helper scripts.
+- [ ] Review all 35 skills and helper scripts.
 - [ ] Confirm the community disclaimer.
 - [ ] Confirm license ownership and contributor policy.
 - [ ] Configure GitHub security advisories.
 - [ ] Run `npm run validate` and `npm test`.
-- [ ] Push and tag `v0.2.0`.
+- [ ] Push and tag `v0.3.0`.
 
 ### npm
 
@@ -363,7 +363,7 @@ Track outcomes rather than only install counts:
 ### skills.sh
 
 - [ ] Verify the GitHub repository is public.
-- [ ] Verify standard skill discovery returns all 34 skills.
+- [ ] Verify standard skill discovery returns all 35 skills.
 - [ ] Install the router through `npx skills add`.
 - [ ] Check the canonical skills.sh page.
 - [ ] File a listing request if indexing does not occur.

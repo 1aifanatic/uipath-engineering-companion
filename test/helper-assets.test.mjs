@@ -1,9 +1,10 @@
 import assert from "node:assert/strict";
-import { existsSync } from "node:fs";
+import { existsSync, mkdtempSync, readFileSync, rmSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { spawnSync } from "node:child_process";
 import test from "node:test";
 import { fileURLToPath } from "node:url";
+import { tmpdir } from "node:os";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const powershellGuard = join(
@@ -27,6 +28,20 @@ const powershellWizard = join(
   "assets",
   "wizard-template.ps1"
 );
+const diagramExporter = join(
+  root,
+  "skills",
+  "uipath-diagram-design",
+  "scripts",
+  "export_diagram.py"
+);
+const diagramExample = join(
+  root,
+  "skills",
+  "uipath-diagram-design",
+  "assets",
+  "example-solution-architecture.html"
+);
 
 function availableCommand(candidates, args) {
   return candidates.find((command) => spawnSync(command, args, { encoding: "utf8" }).status === 0);
@@ -38,6 +53,7 @@ const powershell = availableCommand(["pwsh", "powershell"], [
   "$PSVersionTable.PSVersion.ToString()"
 ]);
 const bash = availableCommand(["bash"], ["--version"]);
+const python = availableCommand(["python3", "python"], ["--version"]);
 
 function powershellArguments(...args) {
   return ["-NoProfile", ...(process.platform === "win32" ? ["-ExecutionPolicy", "Bypass"] : []), ...args];
@@ -94,4 +110,25 @@ test("Bash guard parses", { skip: !bash }, () => {
   assert.equal(existsSync(bashGuard), true);
   const result = spawnSync(bash, ["-n", bashGuard], { encoding: "utf8" });
   assert.equal(result.status, 0, result.stderr);
+});
+
+test("diagram exporter extracts the example SVG without third-party packages", { skip: !python }, () => {
+  const outputDirectory = mkdtempSync(join(tmpdir(), "uipath-diagram-export-"));
+  try {
+    const result = spawnSync(
+      python,
+      [diagramExporter, diagramExample, "--svg", "--output-dir", outputDirectory],
+      { encoding: "utf8" }
+    );
+    assert.equal(result.status, 0, result.stderr);
+    const exported = join(outputDirectory, "example-solution-architecture.svg");
+    assert.equal(existsSync(exported), true);
+    const svg = readFileSync(exported, "utf8");
+    assert.match(svg, /^<svg\b/);
+    assert.match(svg, /viewBox="0 0 1600 900"/);
+    assert.match(svg, /<title\b/);
+    assert.match(svg, /<desc\b/);
+  } finally {
+    rmSync(outputDirectory, { recursive: true, force: true });
+  }
 });

@@ -1,0 +1,4 @@
+interface:
+  display_name: "UiPath Diagram Design"
+  short_description: "Create crisp, evidence-backed UiPath diagrams"
+  default_prompt: "Use $uipath-diagram-design to create a crisp, evidence-backed UiPath diagram from these verified artifacts."
